@@ -5,7 +5,6 @@
 **Vibe coder in progress · learning by building with AI**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Artur--Melo-0D1117?style=flat-square&logo=github&logoColor=39D353)](https://github.com/Artur-Melo)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Artur_Melo-0D1117?style=flat-square&logo=linkedin&logoColor=39D353)](https://www.linkedin.com/in/artur-melo-325322260/)
 [![Instagram](https://img.shields.io/badge/Instagram-@arturmeloo_-0D1117?style=flat-square&logo=instagram&logoColor=39D353)](https://www.instagram.com/arturmeloo_/)
 ![Location](https://img.shields.io/badge/Macei%C3%B3-AL,%20Brazil-0D1117?style=flat-square&logo=googlemaps&logoColor=39D353)
 
@@ -15,7 +14,7 @@
 
 ## `whoami`
 
-Hey! I'm Artur, a student and computer technician for web from Maceió, Brazil. I'm learning development the hands-on way: I get an idea, ask a lot of questions, use AI as a copilot and keep building until it works.
+Hey! I'm Artur, from Maceió, Brazil. I'm learning development the hands-on way: I get an idea, ask a lot of questions, use AI as a copilot and keep building until it works.
 
 I'm not trying to look like a senior engineer. I'm trying to become a better builder — one project, one bug and one "aha!" at a time.
 
@@ -84,17 +83,15 @@ I'm also revisiting Node.js and front-end fundamentals with small exercises and 
 | Project | What it is | Built with |
 | --- | --- | --- |
 | **[Idle Lune](https://github.com/Artur-Melo/idle-lune)** | Multi-account idle-game manager for Android with isolated WebViews, 24/7 mode and signed releases. | Java · WebView · Gradle · GitHub Actions |
-| **[aprendendoNode](https://github.com/Artur-Melo/aprendendoNode)** | Small Node.js exercises from my first steps into the runtime. | JavaScript · Node.js |
-| **[dispesa](https://github.com/Artur-Melo/dispesa)** | Expenses chart component from a Frontend Mentor challenge. | HTML · CSS · JavaScript |
-| **[Flip-card](https://github.com/Artur-Melo/Flip-card)** | A 3D flip profile card with social links. | HTML · CSS |
-| **[provaPratica](https://github.com/Artur-Melo/provaPratica)** | Photographer landing page built while practicing HTML and CSS layout. | HTML · CSS · JavaScript |
-| **[challenge_correct](https://github.com/Artur-Melo/challenge_correct)** | Results summary component from a Frontend Mentor challenge. | HTML · CSS · JavaScript |
+| **[alerta-email](https://github.com/Artur-Melo/alerta-email)** | Python automation that reads Gmail over IMAP, scores important messages and sends grouped alerts to Telegram. | Python · Gmail IMAP · Telegram Bot API |
+| **[nexus-office](https://github.com/Artur-Melo/nexus-office)** | Personal AI-agent workspace with a FastAPI backend, React + TypeScript frontend and a 9Router integration. | Python · FastAPI · React · TypeScript · SQLite |
+| **[adega-online](https://github.com/Artur-Melo/adega-online)** | Fictional online liquor store demo with catalog, checkout, delivery-radius check and an admin dashboard. | React · Vite · Express · SQLite |
 
 ---
 
 ## Say hi
 
-The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/artur-melo-325322260/) or [Instagram](https://www.instagram.com/arturmeloo_/). Found a bug or have an idea for one of my projects? Open an issue on the repo — that's how I learn best.
+The best way to reach me is on [Instagram](https://www.instagram.com/arturmeloo_/). Found a bug or have an idea for one of my projects? Open an issue on the repo — that's how I learn best.
 
 <div align="center">
 
